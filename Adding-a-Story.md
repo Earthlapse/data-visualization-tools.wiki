@@ -4,6 +4,7 @@ Adding a story requires you to perform the following:
 
 ## Story JSON format
 The JSON data structure looks as follows: 
+
     {
         "title": "Example",
         "thumbnail": "http://placehold.it/264x204",
