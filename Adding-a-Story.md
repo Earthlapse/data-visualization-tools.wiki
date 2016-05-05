@@ -1,6 +1,7 @@
 Adding a story requires you to perform the following:
+
 1. Encode the story metadata and a series of keyframes into a JSON file
-2. Add the story as a new item in the software menu
+1. Add the story as a new item in the software menu
 
 ## Story JSON format
 The JSON data structure looks as follows: 
