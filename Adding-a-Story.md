@@ -64,7 +64,7 @@ The JSON data structure looks as follows:
         ]
     }
 
-As you can see, the file begins with two attributes: title and thumbnail image, which are pretty straightforward. Next, the `thumbnailLabels` contains the capture times that you want displayed on the timeline; the left hand side represent original capture times, and the right hand side represent the timeline labels (in case you want to use different text). Finally, we have an array of keyframes. 
+As you can see, the file begins with two attributes: title and thumbnail image, which are pretty straightforward. Next, the `thumbnailLabels` contains the capture times that you want displayed on the timeline; the left hand side represent original capture times, and the right hand side represent the timeline labels (in case you want to show different text). Finally, we have an array of keyframes. 
 
 Each keyframe consists of the following attributes:
 * `Text`: this is what the Explain box will tell the user
